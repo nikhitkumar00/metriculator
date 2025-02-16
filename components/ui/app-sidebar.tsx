@@ -13,9 +13,9 @@ import Link from "next/link";
 
 export function AppSidebar() {
   const menuItems = [
-    { title: "Dashboard", url: "/", icon: Home },
-    { title: "Log Measurements", url: "/log", icon: PlusCircle },
-    { title: "Measurement History", url: "/history", icon: List },
+    { title: "Dashboard", url: "/dashboard", icon: Home },
+    { title: "Add", url: "/new", icon: PlusCircle },
+    { title: "History", url: "/history", icon: List },
   ];
 
   return (

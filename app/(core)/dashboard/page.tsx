@@ -1,5 +1,5 @@
 const page = () => {
-  return <div>page</div>;
+  return <div>logged in page</div>;
 };
 
 export default page;
