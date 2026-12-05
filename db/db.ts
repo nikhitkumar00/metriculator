@@ -1,9 +1,11 @@
 import PocketBase from "pocketbase";
 
-export const pb = new PocketBase("https://your-instance.example");
+export const pb = new PocketBase(
+  process.env.NEXT_PUBLIC_POCKETBASE_URL ?? "https://your-instance.example",
+);
 
 export const isUserValid = pb.authStore.isValid;
-const user = "your-user-id";
+const user = process.env.NEXT_PUBLIC_USER_ID ?? "";
 
 export async function login(email: string, password: string) {
   await pb.collection("users").authWithPassword(email, password);
